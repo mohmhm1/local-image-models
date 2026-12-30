@@ -1,0 +1,161 @@
+{
+ "date": "2026-12-30",
+ "mac": "Apple M5, 16 GB memory, macOS 27.2.1",
+ "seed": 1234,
+ "timing": "whole run: command start to finished file for FastMetal (loads the model each time); queue to finished file for LTX-2.5 in Phosphene",
+ "memory": "peak physical footprint of the process(es); can exceed 16 GB because macOS moves part to disk",
+ "versions": {
+  "fastvideo": "4b54afe2434baa3811baf746a406174a5948e9ce",
+  "fastmetal_5b": "5e4819ec9c",
+  "phosphene": "5.3.0",
+  "ltx_engine": "0.14.19+ltx25.10"
+ },
+ "failures": [
+  "FastMetal 5B at 1280x704, 81 and 121 frames: the stock script ran out of graphics memory in the last step. The rows marked chunked decoded 4 latent frames at a time instead."
+ ],
+ "prompts": {
+  "fisherman": "An elderly fisherman with a weathered face and grey beard in a navy wool sweater stands on a harbour dock at dawn, turns his head slowly toward the camera and smiles, gentle wind moving his beard, boats bobbing behind him, shallow depth of field, cinematic",
+  "espresso": "Close-up of dark espresso pouring into a matte ceramic cup on wet black slate, steam curling upward, rim light, the camera slowly pushes in, shallow depth of field, product commercial",
+  "lake": "Aerial drone shot gliding forward over a turquoise alpine lake below snowy peaks, wildflowers swaying on the shore in the foreground, clear morning light, small ripples on the water",
+  "robot": "Children's book watercolor animation of a small round robot watering sunflowers in a rooftop garden, water pouring from a tin watering can, flowers swaying, warm soft paper texture",
+  "fisherman_speech": "An elderly fisherman with a weathered face and grey beard in a navy wool sweater stands on a harbour dock at dawn, turns his head slowly toward the camera, smiles and says in a low, gravelly voice: \"Morning. Cold one today.\" Gentle wind moving his beard, boats bobbing behind him, shallow depth of field, cinematic. Sound of gulls, creaking boats and small waves against the dock"
+ },
+ "results": [
+  {
+   "name": "fastmetal5b-espresso-832x448-121f",
+   "seconds": 218.8,
+   "peak_memory_gb": 15.82,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-fisherman-1280x704-81f-chunked",
+   "seconds": 253.5,
+   "peak_memory_gb": 19.11,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-fisherman-832x448-121f",
+   "seconds": 180.0,
+   "peak_memory_gb": 15.82,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-lake-1280x704-121f-chunked",
+   "seconds": 497.7,
+   "peak_memory_gb": 20.09,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-lake-1280x704-121f-fast",
+   "seconds": 217.2,
+   "peak_memory_gb": 16.49,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-lake-832x448-121f",
+   "seconds": 201.2,
+   "peak_memory_gb": 15.82,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-robot-832x448-121f",
+   "seconds": 203.6,
+   "peak_memory_gb": 15.82,
+   "sound": false
+  },
+  {
+   "name": "fastmetal5b-fisherman-832x448-121f (first run)",
+   "seconds": 235.7,
+   "peak_memory_gb": 15.82,
+   "sound": false
+  },
+  {
+   "name": "ltx25-espresso-768x448-121f",
+   "seconds": 190.8,
+   "peak_memory_gb": 4.56,
+   "sound": true
+  },
+  {
+   "name": "ltx25-fisherman-768x384-121f",
+   "seconds": 197.6,
+   "peak_memory_gb": 4.08,
+   "sound": true
+  },
+  {
+   "name": "ltx25-fisherman-768x448-121f",
+   "seconds": 187.8,
+   "peak_memory_gb": 5.07,
+   "sound": true
+  },
+  {
+   "name": "ltx25-fisherman_speech-1024x576-121f",
+   "seconds": 355.7,
+   "peak_memory_gb": 6.3,
+   "sound": true
+  },
+  {
+   "name": "ltx25-fisherman_speech-1024x576-241f",
+   "seconds": 925.1,
+   "peak_memory_gb": 4.73,
+   "sound": true
+  },
+  {
+   "name": "ltx25-fisherman_speech-1280x704-121f-standard",
+   "seconds": 636.5,
+   "peak_memory_gb": 5.67,
+   "sound": true
+  },
+  {
+   "name": "ltx25-fisherman_speech-768x448-121f",
+   "seconds": 181.9,
+   "peak_memory_gb": 4.55,
+   "sound": true
+  },
+  {
+   "name": "ltx25-lake-768x448-121f",
+   "seconds": 185.6,
+   "peak_memory_gb": 4.79,
+   "sound": true
+  },
+  {
+   "name": "ltx25-robot-768x448-121f",
+   "seconds": 218.4,
+   "peak_memory_gb": 4.82,
+   "sound": true
+  }
+ ],
+ "cloud": {
+  "service": "Kie.ai",
+  "prompt": "fisherman_speech",
+  "timing": "request sent to finished clip, waiting included; one run each",
+  "results": [
+   {
+    "model": "google/gemini-omni-flash-1-2",
+    "options": {
+     "duration": 5,
+     "aspect_ratio": "16:9",
+     "resolution": "720p"
+    },
+    "size": "1280x720",
+    "seconds": 44.8,
+    "credits": 45.0,
+    "usd": 0.225,
+    "sound": true
+   },
+   {
+    "model": "kling-4.5-preview/text-to-video",
+    "options": {
+     "duration": 5,
+     "aspect_ratio": "16:9",
+     "resolution": "480p",
+     "draft": true
+    },
+    "size": "848x480",
+    "seconds": 145.9,
+    "credits": 59.0,
+    "usd": 0.295,
+    "sound": true
+   }
+  ]
+ }
+}

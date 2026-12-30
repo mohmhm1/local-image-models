@@ -1,0 +1,14 @@
+{
+  "images": {
+    "portrait": "Studio portrait of an elderly fisherman with a weathered face and grey beard, navy wool sweater, single softbox light, dark grey backdrop, 85mm photo",
+    "product": "Product photo of a matte ceramic espresso cup on wet black slate, rim light, steam rising, shallow depth of field",
+    "text": "A chalkboard cafe sign on a wooden easel that reads \"FRESH COFFEE\" on the first line and \"OPEN UNTIL 9\" on the second line, sunny street",
+    "landscape": "Wide landscape of a turquoise alpine lake below snowy peaks, wildflowers in the foreground, clear morning light",
+    "illustration": "Children's book illustration of a small robot watering sunflowers in a rooftop garden, warm watercolor, soft paper texture",
+    "multi_object": "On a white table from left to right: a red cube, a blue sphere, a green cone, and a yellow mug holding exactly three pencils"
+  },
+  "edits": {
+    "front": "Edit this photo. Paint the light blue siding of the double house in the center a deep sage green, paint its front door glossy red, and add a black lantern-style wall light on each side of the door. Keep everything else exactly the same: the neighboring houses, windows, white trim, roof, steps, fence, yard, bins, sky, lighting and camera angle.",
+    "kitchen": "Edit this photo. Paint all the kitchen cabinets navy blue with brushed brass handles, replace the white backsplash with glossy emerald green square tiles, and put a wooden bowl of lemons on the counter next to the sink. Keep everything else exactly the same: the room layout, window, stove, range hood, dishwasher, sink, faucet, countertop, floor, walls, lighting and camera angle."
+  }
+}

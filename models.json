@@ -1,0 +1,17 @@
+{
+  "z-image": {
+    "title": "Z-Image Turbo", "maker": "Alibaba Tongyi Lab", "good_for": "all-round pictures and signs with words",
+    "repo": "mflux-community/z-image-turbo-mflux-q4", "revision": "f427e257d8e6ffa03edd4d9ac554a05809da456c",
+    "steps": 9, "download_gb": 5.9, "licence": "Apache-2.0"
+  },
+  "iris": {
+    "title": "Iris 3B Turbo", "maker": "Speridlabs", "good_for": "quick ideas",
+    "repo": "mflux-community/iris-3b-turbo-mflux-q4", "revision": "9255cd3ad3cf65b98e7a45fa1863e4c4919cc0b2",
+    "steps": 4, "download_gb": 5.1, "licence": "Apache-2.0"
+  },
+  "flux3": {
+    "title": "FLUX 3 Image Klein", "maker": "Black Forest Labs", "good_for": "lifelike detail, and editing your own photos",
+    "repo": "mflux-community/flux-3-image-klein-mflux-q4", "revision": "79c0034de040c460e9685bf0127f40af042a2abe",
+    "steps": 16, "download_gb": 5.3, "licence": "FLUX Kommunity License: free for personal use; pictures may be used commercially if you make under US$5M a year"
+  }
+}

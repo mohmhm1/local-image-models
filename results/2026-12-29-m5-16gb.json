@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-29",
+ "mac": "Apple M5, 16 GB memory, macOS 27.2.1",
+ "size": "1024x1024",
+ "seed": 42,
+ "attempts": "one per prompt and model, nothing re-rolled",
+ "cloud_price": "Kie.ai credits, counted as US$0.005 each",
+ "cloud_time": "includes sending, waiting in the queue and checking every 3 seconds",
+ "text_to_image": {
+  "mac": {
+   "z-image": [
+    {
+     "prompt": "portrait",
+     "seconds": 54.4,
+     "peak_memory_gb": 7.3
+    },
+    {
+     "prompt": "product",
+     "seconds": 60.5,
+     "peak_memory_gb": 7.3
+    },
+    {
+     "prompt": "text",
+     "seconds": 56.1,
+     "peak_memory_gb": 7.3
+    },
+    {
+     "prompt": "landscape",
+     "seconds": 55.1,
+     "peak_memory_gb": 7.3
+    },
+    {
+     "prompt": "illustration",
+     "seconds": 54.4,
+     "peak_memory_gb": 7.3
+    },
+    {
+     "prompt": "multi_object",
+     "seconds": 55.7,
+     "peak_memory_gb": 7.3
+    }
+   ],
+   "iris": [
+    {
+     "prompt": "portrait",
+     "seconds": 37.3,
+     "peak_memory_gb": 6.35
+    },
+    {
+     "prompt": "product",
+     "seconds": 62.0,
+     "peak_memory_gb": 6.35
+    },
+    {
+     "prompt": "text",
+     "seconds": 42.5,
+     "peak_memory_gb": 6.35
+    },
+    {
+     "prompt": "landscape",
+     "seconds": 58.1,
+     "peak_memory_gb": 6.35
+    },
+    {
+     "prompt": "illustration",
+     "seconds": 33.5,
+     "peak_memory_gb": 6.35
+    },
+    {
+     "prompt": "multi_object",
+     "seconds": 26.1,
+     "peak_memory_gb": 6.35
+    }
+   ],
+   "flux3": [
+    {
+     "prompt": "portrait",
+     "seconds": 92.3,
+     "peak_memory_gb": 6.74
+    },
+    {
+     "prompt": "product",
+     "seconds": 93.0,
+     "peak_memory_gb": 6.74
+    },
+    {
+     "prompt": "text",
+     "seconds": 90.4,
+     "peak_memory_gb": 6.74
+    },
+    {
+     "prompt": "landscape",
+     "seconds": 86.3,
+     "peak_memory_gb": 6.74
+    },
+    {
+     "prompt": "illustration",
+     "seconds": 98.2,
+     "peak_memory_gb": 6.74
+    },
+    {
+     "prompt": "multi_object",
+     "seconds": 99.6,
+     "peak_memory_gb": 6.74
+    }
+   ]
+  },
+  "cloud": {
+   "seedream-5.5": {
+    "model_id_at_kie_ai": "seedream/5-5-text-to-image",
+    "options": {
+     "size": "1K"
+    },
+    "runs": [
+     {
+      "prompt": "portrait",
+      "seconds": 15.9,
+      "usd": 0.018
+     },
+     {
+      "prompt": "product",
+      "seconds": 19.2,
+      "usd": 0.018
+     },
+     {
+      "prompt": "text",
+      "seconds": 19.1,
+      "usd": 0.018
+     },
+     {
+      "prompt": "landscape",
+      "seconds": 12.8,
+      "usd": 0.018
+     },
+     {
+      "prompt": "illustration",
+      "seconds": 22.1,
+      "usd": 0.018
+     },
+     {
+      "prompt": "multi_object",
+      "seconds": 17.2,
+      "usd": 0.018
+     }
+    ]
+   },
+   "nano-banana-3": {
+    "model_id_at_kie_ai": "nano-banana-3",
+    "options": {
+     "resolution": "1K",
+     "output_format": "png"
+    },
+    "runs": [
+     {
+      "prompt": "portrait",
+      "seconds": 19.0,
+      "usd": 0.02
+     },
+     {
+      "prompt": "product",
+      "seconds": 25.3,
+      "usd": 0.02
+     },
+     {
+      "prompt": "text",
+      "seconds": 19.3,
+      "usd": 0.02
+     },
+     {
+      "prompt": "landscape",
+      "seconds": 22.5,
+      "usd": 0.02
+     },
+     {
+      "prompt": "multi_object",
+      "seconds": 16.6,
+      "usd": 0.02
+     },
+     {
+      "prompt": "illustration",
+      "seconds": 25.6,
+      "usd": 0.02
+     }
+    ]
+   },
+   "gpt-image-2.6": {
+    "model_id_at_kie_ai": "gpt-image-2-6/sunburst-text-to-image",
+    "options": {
+     "resolution": "1K",
+     "quality": "high",
+     "output_format": "png"
+    },
+    "runs": [
+     {
+      "prompt": "portrait",
+      "seconds": 44.2,
+      "usd": 0.048
+     },
+     {
+      "prompt": "product",
+      "seconds": 51.0,
+      "usd": 0.048
+     },
+     {
+      "prompt": "text",
+      "seconds": 57.1,
+      "usd": 0.048
+     },
+     {
+      "prompt": "landscape",
+      "seconds": 58.2,
+      "usd": 0.048
+     },
+     {
+      "prompt": "illustration",
+      "seconds": 58.3,
+      "usd": 0.048
+     },
+     {
+      "prompt": "multi_object",
+      "seconds": 38.0,
+      "usd": 0.048
+     }
+    ]
+   }
+  }
+ },
+ "photo_edits": {
+  "flux3 (photo sent at 1536x1024)": {
+   "front": {
+    "seconds": 337.6,
+    "peak_memory_gb": 13.86
+   },
+   "kitchen": {
+    "seconds": 407.1,
+    "peak_memory_gb": 13.86
+   }
+  },
+  "seedream-5-5": {
+   "kitchen": {
+    "seconds": 23.4,
+    "usd": 0.025
+   },
+   "front": {
+    "seconds": 23.4,
+    "usd": 0.025
+   }
+  },
+  "nano-banana-3": {
+   "kitchen": {
+    "seconds": 26.5,
+    "usd": 0.02
+   },
+   "front": {
+    "seconds": 36.0,
+    "usd": 0.02
+   }
+  },
+  "gpt-image-2-6": {
+   "front": {
+    "seconds": 51.7,
+    "usd": 0.048
+   },
+   "kitchen": {
+    "seconds": 54.9,
+    "usd": 0.048
+   }
+  },
+  "flux3 (second run, same seed, photo shrunk to 1248x832 by local_images.py; not in the published comparison)": {
+   "front": {
+    "seconds": 241.3,
+    "peak_memory_gb": 6.9
+   },
+   "kitchen": {
+    "seconds": 216.2,
+    "peak_memory_gb": 6.9
+   }
+  }
+ }
+}
